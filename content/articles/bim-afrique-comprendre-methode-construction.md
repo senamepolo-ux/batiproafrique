@@ -1,10 +1,11 @@
 ---
 title: "Le BIM, cette révolution silencieuse que l'Afrique peut s'approprier"
 slug: "bim-afrique-comprendre-methode-construction"
+seoTitle: "Le BIM en Afrique : la Méthode Expliquée Simplement"
 date: "2026-04-26"
 priority: 3
 category: "Innovation"
-excerpt: "Le BIM transforme la construction mondiale depuis vingt ans. L'Afrique a aujourd'hui tous les atouts pour s'en saisir. Voici la méthode expliquée simplement, ses sept dimensions et comment commencer."
+excerpt: "Le BIM transforme la construction depuis vingt ans. Ses sept dimensions expliquées simplement, et comment l'Afrique peut s'en saisir maintenant."
 image: "/images/articles/bim-axonometrie-batiment.jpg"
 imageCredit: "© Arquitectura | Diseño"
 readTime: "12 min"

@@ -1,11 +1,12 @@
 ---
 title: "Combien Coûte la Construction d'une Maison au Sénégal en 2026 ?"
 slug: "cout-construction-maison-senegal-2026"
+seoTitle: "Prix Construction Maison Sénégal 2026 : Ciment, Fer, m²"
 date: "2026-04-12"
 dateReleve: "2026-08-03"
 priority: 7
 category: "Coûts & Budget"
-excerpt: "Guide complet des prix de construction au Sénégal en 2026 : prix au m², budgets types, coût des matériaux et conseils pour optimiser votre investissement. Chiffres sourcés et datés."
+excerpt: "Prix du sac de ciment, de la tonne de fer, du m³ de sable et du m² construit au Sénégal en 2026. Chiffres relevés, datés et sourcés."
 image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80"
 readTime: "13 min"
 tags: ["construction", "sénégal", "budget", "prix", "2026", "maison"]

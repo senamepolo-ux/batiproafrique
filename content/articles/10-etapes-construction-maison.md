@@ -1,10 +1,11 @@
 ---
 title: "Les 12 Étapes pour Construire sa Maison de A à Z au Sénégal"
 slug: "10-etapes-construction-maison"
+seoTitle: "Construire sa Maison au Sénégal : les 12 Étapes de A à Z"
 date: "2026-04-08"
 priority: 1
 category: "Guide Pratique"
-excerpt: "De l'achat du terrain à la remise des clés : les 12 étapes essentielles pour construire votre maison au Sénégal. Bureau d'étude, bureau de contrôle, planning et budget détaillés."
+excerpt: "De l'achat du terrain à la remise des clés : les 12 étapes pour construire au Sénégal, avec bureau d'étude, bureau de contrôle et budget."
 image: "/images/articles/maison-moucharabieh.jpg"
 imageCredit: "© Géraldine Bruneel ou Joe Kesrouani"
 readTime: "10 min"

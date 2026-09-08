@@ -1,10 +1,11 @@
 ---
 title: "Construire sans Architecte au Sénégal : Les Risques que Personne ne Vous Dit"
 slug: "construire-sans-architecte-senegal"
+seoTitle: "Construire sans Architecte au Sénégal : les Risques"
 date: "2026-04-11"
 priority: 5
 category: "Reglementation"
-excerpt: "Au Sénégal, beaucoup construisent sans architecte pour économiser. Mais les risques sont réels : malfaçons, problèmes juridiques, surcoûts. Découvrez quand un architecte est obligatoire et quand vous pouvez vous en passer."
+excerpt: "Quand l'architecte est-il obligatoire au Sénégal ? Malfaçons, litiges, surcoûts : ce que vous risquez à vous en passer, et quand c'est permis."
 image: "/images/articles/plans-architecte.jpg"
 imageCredit: "© Denilson Machado — Studio Guilherme Torres"
 readTime: "8 min"

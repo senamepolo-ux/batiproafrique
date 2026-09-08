@@ -1,10 +1,11 @@
 ---
 title: "Achat de Terrain au Sénégal : Les Documents Obligatoires et Comment Éviter les Arnaques"
 slug: "documents-achat-terrain-senegal"
+seoTitle: "Terrain au Sénégal : Titre Foncier, Bail ou Délibération"
 date: "2026-04-13"
 priority: 8
 category: "Reglementation"
-excerpt: "Titre foncier, bail, délibération : quels documents exiger avant d'acheter un terrain au Sénégal ? Guide complet des procédures et des pièges à éviter pour sécuriser votre investissement."
+excerpt: "Quels papiers exiger avant d'acheter un terrain au Sénégal : titre foncier, bail, délibération, acte administratif. Et les pièges à éviter."
 image: "/images/articles/terrain-brousse.jpg"
 imageCredit: "Paysage de Garrigue"
 readTime: "8 min"

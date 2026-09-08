@@ -21,7 +21,10 @@ export async function generateMetadata({
   if (!article) return {};
 
   return {
-    title: article.title,
+    // `absolute` retire le suffixe « | BatiPro Afrique » du gabarit global.
+    // Google affiche déjà le nom du site au-dessus du titre : le répéter
+    // coûtait 18 caractères et faisait tronquer les onze titres.
+    title: { absolute: article.seoTitle || article.title },
     description: article.excerpt,
     keywords: article.tags,
     alternates: {

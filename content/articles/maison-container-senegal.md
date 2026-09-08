@@ -1,11 +1,12 @@
 ---
 title: "Container au Sénégal : Prix 2026, Livraison et Coût d'une Maison"
 slug: "maison-container-senegal"
+seoTitle: "Prix Container Sénégal 2026 : 20 Pieds, 40 Pieds, Maison"
 date: "2026-04-13"
 dateReleve: "2026-08-12"
 priority: 11
 category: "Innovation"
-excerpt: "Combien coûte un conteneur au Sénégal en 2026 ? Prix d'achat 20 et 40 pieds, tarifs de livraison par zone, coût réel d'une maison container et limites du climat tropical."
+excerpt: "Prix d'un conteneur 20 et 40 pieds au Sénégal, vide ou dédouané, coût de livraison par zone et budget réel d'une maison container sous le climat."
 image: "/images/articles/maison-container.jpg"
 imageCredit: "© Fernando Alda — Felipe Assadi Arquitectos"
 readTime: "10 min"

@@ -1,10 +1,11 @@
 ---
 title: "Toiture au Sénégal : Zinc, Tuile ou Béton ? Le Comparatif Complet"
 slug: "toiture-zinc-tuile-beton-senegal"
+seoTitle: "Prix Toiture Sénégal 2026 : Tôle, Zinc, Tuile ou Béton"
 date: "2026-04-12"
 priority: 10
 category: "Materiaux"
-excerpt: "Tôle zinc, tuiles en béton, dalle béton : quelle toiture choisir au Sénégal ? Comparatif détaillé des prix, performances thermiques et durabilité pour faire le bon choix."
+excerpt: "Prix au m² du bac aluzinc, de la tuile béton et de la dalle au Sénégal, coût complet pour 100 m², et ce que les Sénégalais posent sur leur toit."
 image: "/images/articles/toiture-tole.jpg"
 imageCredit: "© Pablo Blanco — Puranun Arquitectos"
 readTime: "11 min"

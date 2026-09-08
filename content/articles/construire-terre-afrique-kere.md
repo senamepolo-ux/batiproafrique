@@ -1,10 +1,11 @@
 ---
 title: "Construire en Afrique avec la Terre : Le Matériau d'Avenir que Kéré a Montré au Monde"
 slug: "construire-terre-afrique-kere"
+seoTitle: "Maison en Terre en Afrique : Terre Cuite, Crue et BTC"
 date: "2026-04-17"
 priority: 6
 category: "Matériaux"
-excerpt: "Brique en terre cuite, terre crue, BTC : ces matériaux africains sont plus solides, plus frais et moins polluants que le béton. Francis Kéré l'a prouvé au monde entier. Voici pourquoi l'avenir de la construction africaine est dans la terre."
+excerpt: "Terre cuite, terre crue, brique compressée : pourquoi ces matériaux africains battent le béton. L'exemple de Francis Kéré au Goethe-Institut de Dakar."
 image: "/images/articles/kere-goethe-institut-dakar.jpg"
 imageCredit: "© Sylvain Cherkaoui / Kéré Architecture"
 readTime: "14 min"

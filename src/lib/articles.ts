@@ -41,7 +41,15 @@ export interface Fournisseur {
 }
 
 export interface ArticleMeta {
+  /** Titre éditorial, affiché en h1 sur la page et sur les cartes */
   title: string;
+  /**
+   * Titre affiché dans les résultats Google, quand il doit différer du titre
+   * éditorial. Google coupe au-delà d'une soixantaine de caractères, et les
+   * lecteurs cherchent des mots concrets (« prix », « 2026 ») que le titre
+   * d'article n'a pas toujours à porter.
+   */
+  seoTitle?: string;
   slug: string;
   date: string;
   category: string;

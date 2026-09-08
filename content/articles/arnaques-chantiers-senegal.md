@@ -1,10 +1,11 @@
 ---
 title: "Les 8 Arnaques les Plus Courantes sur les Chantiers au Sénégal"
 slug: "arnaques-chantiers-senegal"
+seoTitle: "8 Arnaques de Chantier au Sénégal et Comment les Éviter"
 date: "2026-04-11"
 priority: 2
 category: "Conseils"
-excerpt: "Vol de matériaux, faux devis, malfaçons cachées : découvrez les arnaques les plus fréquentes sur les chantiers sénégalais et comment vous en protéger efficacement."
+excerpt: "Vol de matériaux, béton sous-dosé, faux devis, abandon de chantier : les 8 arnaques les plus fréquentes au Sénégal et comment s'en protéger."
 image: "/images/articles/ouvrier-echafaudage.jpg"
 imageCredit: "© Jean-Pierre Attal"
 readTime: "10 min"

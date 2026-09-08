@@ -1,10 +1,11 @@
 ---
-title: "Le Rôle de l'Ingénieur Génie Civil dans la Construction au Sénégal : Pourquoi il est Indispensable"
+title: "Le Rôle de l'Ingénieur Génie Civil dans la Construction au Sénégal"
 slug: "role-ingenieur-genie-civil-senegal"
+seoTitle: "Ingénieur Génie Civil au Sénégal : Rôle, Prix, Utilité"
 date: "2026-04-15"
 priority: 4
 category: "Guide Pratique"
-excerpt: "De l'étude de sol au suivi de chantier, découvrez pourquoi l'ingénieur génie civil est la clé d'une construction solide, stable et durable au Sénégal. Géotechnique, bureau d'étude, bureau de contrôle : tout comprendre."
+excerpt: "De l'étude de sol au suivi de chantier : ce que fait un ingénieur génie civil au Sénégal, ce qu'il coûte, et pourquoi s'en passer coûte plus cher."
 image: "/images/articles/ingenieur-plans-chantier.jpg"
 readTime: "14 min"
 tags: ["ingenieur", "genie civil", "structure", "geotechnique", "bureau etude", "senegal", "construction"]
