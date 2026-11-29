@@ -6,12 +6,8 @@ export default function NewsletterSection() {
       id="newsletter"
       className="py-20 bg-mocha-deep relative overflow-hidden scroll-mt-20"
     >
-      <div className="grain-overlay absolute inset-0" />
       <div className="relative z-10 max-w-3xl mx-auto px-4 text-center">
-        <span className="text-sand-gold text-sm uppercase tracking-widest font-semibold">
-          Newsletter
-        </span>
-        <h2 className="font-heading text-3xl lg:text-4xl text-white-cream mt-3 mb-4">
+        <h2 className="font-heading text-3xl lg:text-4xl text-white-cream mb-4">
           Recevez nos prochains guides gratuitement
         </h2>
         <p className="text-mocha-light mb-8 max-w-xl mx-auto">
@@ -34,7 +30,7 @@ export default function NewsletterSection() {
               name="EMAIL"
               autoComplete="email"
               placeholder="Votre adresse email"
-              className="newsletter-input flex-1 px-5 py-3.5 rounded-full bg-mocha-dark/50 border border-mocha/30 text-white-cream placeholder-mocha-light text-sm"
+              className="newsletter-input flex-1 px-5 py-3.5 rounded-md bg-mocha-dark/50 border border-mocha/30 text-white-cream placeholder-mocha-light text-sm"
               required
             />
             {/*
@@ -53,7 +49,7 @@ export default function NewsletterSection() {
             <input type="hidden" name="locale" value="fr" />
             <button
               type="submit"
-              className="bg-terracotta hover:bg-terracotta/90 text-white px-8 py-3.5 rounded-full font-semibold text-sm tracking-wide transition-all hover:shadow-lg hover:shadow-terracotta/25 transform hover:-translate-y-0.5 whitespace-nowrap"
+              className="bg-terracotta hover:bg-terracotta/90 text-white px-8 py-3.5 rounded-md font-semibold text-sm transition-colors whitespace-nowrap"
             >
               S&apos;inscrire
             </button>
@@ -63,13 +59,13 @@ export default function NewsletterSection() {
             <input
               type="email"
               placeholder="Votre adresse email"
-              className="newsletter-input flex-1 px-5 py-3.5 rounded-full bg-mocha-dark/30 border border-mocha/20 text-mocha-light placeholder-mocha/60 text-sm cursor-not-allowed"
+              className="newsletter-input flex-1 px-5 py-3.5 rounded-md bg-mocha-dark/30 border border-mocha/20 text-mocha-light placeholder-mocha/60 text-sm cursor-not-allowed"
               disabled
             />
             <button
               type="button"
               disabled
-              className="bg-mocha-dark/60 text-mocha-light px-8 py-3.5 rounded-full font-semibold text-sm tracking-wide whitespace-nowrap cursor-not-allowed"
+              className="bg-mocha-dark/60 text-mocha-light px-8 py-3.5 rounded-md font-semibold text-sm whitespace-nowrap cursor-not-allowed"
             >
               Bientôt disponible
             </button>

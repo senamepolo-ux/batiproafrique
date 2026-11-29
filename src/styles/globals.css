@@ -133,29 +133,17 @@ body {
   font-weight: 600;
 }
 
-/* Encadré « À noter » : une note en marge, pas une alerte.
-   Un filet fin au-dessus, une étiquette discrète, le texte reste droit. */
+/* Encadré « À noter » : une simple phrase, un peu plus petite.
+   Ni fond, ni étiquette, ni italique. */
 .article-content blockquote {
-  margin: 2rem 0;
-  padding: 1rem 0 0;
-  border-top: 1px solid var(--mocha-deep);
-  color: #4a3a30;
+  margin: 1.5rem 0 2rem;
+  color: var(--mocha-dark);
 }
 
 .article-content blockquote p {
   font-size: 1rem;
   line-height: 1.7;
   margin-bottom: 0;
-}
-
-.article-content blockquote strong:first-child {
-  display: block;
-  margin-bottom: 0.35rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--terracotta);
 }
 
 /* Tableaux : la lecture d'un tableau de presse, pas d'un tableur.

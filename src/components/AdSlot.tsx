@@ -4,24 +4,13 @@ interface AdSlotProps {
   className?: string;
 }
 
-const sizes: Record<string, string> = {
-  banner: "min-h-[90px] w-full",
-  rectangle: "min-h-[250px] w-full max-w-[300px] mx-auto",
-  "in-article": "min-h-[250px] w-full",
-  sidebar: "min-h-[250px] w-[300px]",
-};
-
-export default function AdSlot({ id, type, className = "" }: AdSlotProps) {
-  return (
-    <>
-      {/* GOOGLE ADSENSE : {type} */}
-      <div
-        id={id}
-        className={`ad-slot ${sizes[type]} ${className}`}
-        data-ad-slot={id}
-      >
-        <span>Espace publicitaire</span>
-      </div>
-    </>
-  );
+/*
+ * Emplacement publicitaire. Tant qu'AdSense n'est pas activé, il ne rend
+ * rien : un cadre vide « Espace publicitaire » montrait aux lecteurs un
+ * chantier inachevé. Le jour de l'activation, insérer ici le code AdSense
+ * (ins.adsbygoogle avec data-ad-slot={id}).
+ */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export default function AdSlot(_props: AdSlotProps) {
+  return null;
 }
