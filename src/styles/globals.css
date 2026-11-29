@@ -133,22 +133,41 @@ body {
   font-weight: 600;
 }
 
+/* Encadré « À noter » : une note en marge, pas une alerte.
+   Un filet fin au-dessus, une étiquette discrète, le texte reste droit. */
 .article-content blockquote {
-  border-left: 4px solid var(--terracotta);
-  padding-left: 1.25rem;
-  margin: 1.5rem 0;
-  font-style: italic;
-  color: var(--cement-gray);
-  background-color: var(--mocha-cream);
-  padding: 1rem 1.25rem;
-  border-radius: 0 8px 8px 0;
+  margin: 2rem 0;
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--mocha-deep);
+  color: #4a3a30;
 }
 
+.article-content blockquote p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.article-content blockquote strong:first-child {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+/* Tableaux : la lecture d'un tableau de presse, pas d'un tableur.
+   Pas de fond, pas de bandes alternées ; seulement des filets. */
 .article-content table {
   width: 100%;
   border-collapse: collapse;
-  margin: 1.5rem 0;
-  font-size: 0.95rem;
+  margin: 2rem 0;
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+  border-top: 2px solid var(--mocha-deep);
+  border-bottom: 1px solid var(--mocha-deep);
   /* Les tableaux à quatre colonnes dépassent la largeur d'un téléphone.
      Sans ceci ils sont coupés et le lecteur perd la dernière colonne. */
   display: block;
@@ -164,20 +183,31 @@ body {
 }
 
 .article-content th {
-  background-color: var(--mocha-dark);
-  color: white;
-  padding: 0.75rem 1rem;
+  padding: 0.85rem 1rem 0.6rem 0;
   text-align: left;
+  vertical-align: bottom;
+  font-size: 0.75rem;
   font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cement-gray);
+  border-bottom: 1px solid var(--mocha-deep);
 }
 
 .article-content td {
-  padding: 0.75rem 1rem;
+  padding: 0.85rem 1rem 0.85rem 0;
   border-bottom: 1px solid var(--concrete-light);
+  color: #4a3a30;
 }
 
-.article-content tr:nth-child(even) {
-  background-color: var(--mocha-cream);
+.article-content tr:last-child td {
+  border-bottom: none;
+}
+
+.article-content td:first-child {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.1rem;
+  color: var(--mocha-deep);
 }
 
 /* ===== Ad Slot Placeholder ===== */
