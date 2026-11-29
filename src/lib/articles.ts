@@ -52,6 +52,8 @@ export interface ArticleMeta {
   seoTitle?: string;
   slug: string;
   date: string;
+  /** Date du dernier relevé des prix, affichée sous le titre */
+  dateReleve?: string;
   category: string;
   excerpt: string;
   image: string;

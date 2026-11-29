@@ -47,33 +47,35 @@ export async function generateMetadata({
 
 function ImmersiveImage({ img }: { img: SectionImage }) {
   return (
-    <div className="relative w-full overflow-hidden bg-mocha-deep">
+    <figure className="my-12 lg:my-16">
       <img
         src={img.url}
         alt={img.alt}
-        className="w-full h-auto max-h-[85vh] object-contain"
+        className="w-full h-auto max-h-[85vh] object-cover"
         loading="lazy"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-mocha-deep/70 via-mocha-deep/20 to-transparent" />
       {(img.caption || img.credit) && (
-        <div className="absolute bottom-0 left-0 right-0 p-6 lg:p-10">
-          <div className="max-w-4xl mx-auto">
-            {img.caption && (
-              <p className="text-white-cream font-heading text-lg lg:text-2xl leading-snug">
-                {img.caption}
-              </p>
-            )}
-            {img.credit && (
-              <p className="text-white-cream/60 text-xs mt-2 font-sans">
-                {img.credit}
-              </p>
-            )}
-          </div>
-        </div>
+        <figcaption className="max-w-[46rem] mx-auto px-5 mt-4">
+          {img.caption && (
+            <p className="font-heading text-xl text-mocha-deep leading-snug">
+              {img.caption}
+            </p>
+          )}
+          {img.credit && (
+            <p className="text-sm text-cement-gray mt-1">{img.credit}</p>
+          )}
+        </figcaption>
       )}
-    </div>
+    </figure>
   );
 }
+
+const formatDate = (d: string) =>
+  new Date(d).toLocaleDateString("fr-FR", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
 
 export default async function ArticlePage({
   params,
@@ -178,50 +180,44 @@ export default async function ArticlePage({
         }}
       />
 
-      {/* Hero Image */}
-      <div className="relative overflow-hidden bg-mocha-deep">
-        <img
-          src={article.image}
-          alt={article.title}
-          className="w-full h-auto max-h-[85vh] min-h-[350px] object-contain"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-mocha-deep via-mocha-deep/60 to-transparent" />
-        <div className="absolute bottom-0 left-0 right-0 p-6 lg:p-12 max-w-4xl mx-auto">
-          <div className="inline-block bg-terracotta/90 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4">
-            {article.category}
-          </div>
-          <h1 className="font-heading text-3xl lg:text-5xl text-white-cream leading-tight">
+      {/* En-tête de l'article : le titre d'abord, la photo ensuite */}
+      <header className="pt-32 lg:pt-40 bg-white-cream">
+        <div className="max-w-[46rem] mx-auto px-5">
+          <nav className="text-sm text-cement-gray" aria-label="Fil d'Ariane">
+            <Link href="/" className="hover:text-terracotta">Accueil</Link>
+            <span className="mx-2">/</span>
+            <Link href="/#articles" className="hover:text-terracotta">{article.category}</Link>
+          </nav>
+          <h1 className="mt-6 font-heading text-[2.25rem] leading-[1.12] lg:text-5xl text-mocha-deep">
             {article.title}
           </h1>
-          <div className="flex items-center space-x-4 mt-4 text-mocha-cream text-sm">
-            <span>
-              {new Date(article.date).toLocaleDateString("fr-FR", {
-                day: "numeric",
-                month: "long",
-                year: "numeric",
-              })}
-            </span>
-            <span>--</span>
-            <span>{article.readTime} de lecture</span>
-          </div>
+          <p className="mt-5 text-xl text-mocha-dark leading-relaxed">
+            {article.excerpt}
+          </p>
+          <p className="mt-6 text-sm text-cement-gray">
+            {article.dateReleve
+              ? `Prix relevés le ${formatDate(article.dateReleve)}`
+              : `Publié le ${formatDate(article.date)}`}
+            <span className="mx-2">·</span>
+            {article.readTime} de lecture
+          </p>
         </div>
-        {article.imageCredit && (
-          <div className="absolute bottom-2 right-4">
-            <p className="text-white/50 text-xs font-sans">{article.imageCredit}</p>
-          </div>
-        )}
-      </div>
 
-      {/* Breadcrumb */}
-      <div className="max-w-4xl mx-auto px-4 py-4">
-        <nav className="text-sm text-cement-gray">
-          <Link href="/" className="hover:text-terracotta transition-colors">Accueil</Link>
-          <span className="mx-2">/</span>
-          <Link href="/#articles" className="hover:text-terracotta transition-colors">Articles</Link>
-          <span className="mx-2">/</span>
-          <span className="text-mocha-dark">{article.title}</span>
-        </nav>
-      </div>
+        <figure className="mt-10 lg:mt-14 max-w-6xl mx-auto">
+          <img
+            src={article.image}
+            alt={article.title}
+            className="w-full h-auto max-h-[75vh] object-cover lg:rounded-lg"
+          />
+          {article.imageCredit && (
+            <figcaption className="px-5 lg:px-0 mt-3 text-sm text-cement-gray">
+              {article.imageCredit}
+            </figcaption>
+          )}
+        </figure>
+      </header>
+
+      <div className="h-10 lg:h-14" />
 
       {/* Article Content with Immersive Images */}
       {renderItems.map((item, i) => {
@@ -232,20 +228,20 @@ export default async function ArticlePage({
         }
         if (item.type === "fournisseur") {
           return (
-            <div key={`f-${i}`} className="max-w-4xl mx-auto px-4">
+            <div key={`f-${i}`} className="max-w-[46rem] mx-auto px-5">
               <FournisseurCard f={fournisseurs[item.index]} />
             </div>
           );
         }
         if (item.type === "ad") {
           return (
-            <div key={`ad-${i}`} className="max-w-4xl mx-auto px-4">
+            <div key={`ad-${i}`} className="max-w-[46rem] mx-auto px-5">
               <AdSlot id="ad-in-article" type="in-article" />
             </div>
           );
         }
         return (
-          <div key={`html-${i}`} className="max-w-4xl mx-auto px-4">
+          <div key={`html-${i}`} className="max-w-[46rem] mx-auto px-5">
             <div
               className="article-content"
               dangerouslySetInnerHTML={{ __html: item.html || "" }}
@@ -254,33 +250,16 @@ export default async function ArticlePage({
         );
       })}
 
-      {/* Tags */}
-      <div className="max-w-4xl mx-auto px-4 mt-12 pt-8 border-t border-concrete-light">
-        <div className="flex flex-wrap gap-2 pb-8">
-          {article.tags.map((tag) => (
-            <span
-              key={tag}
-              className="px-3 py-1 bg-mocha-cream text-mocha-dark text-sm rounded-full"
-            >
-              #{tag}
-            </span>
-          ))}
-        </div>
-      </div>
+      <AdSlot id="ad-post-article" type="in-article" />
 
-      {/* GOOGLE ADSENSE : Bas d'article */}
-      <div className="max-w-4xl mx-auto px-4 pb-8">
-        <AdSlot id="ad-post-article" type="in-article" />
-      </div>
-
-      {/* Related Articles */}
+      {/* À lire ensuite */}
       {related.length > 0 && (
-        <section className="bg-mocha-cream/50 py-16">
-          <div className="max-w-7xl mx-auto px-4">
-            <h2 className="font-heading text-2xl lg:text-3xl text-mocha-dark text-center mb-10">
-              Articles recommandés
+        <section className="mt-20 bg-mocha-cream py-16 lg:py-20">
+          <div className="max-w-6xl mx-auto px-5 sm:px-8">
+            <h2 className="font-heading text-3xl text-mocha-deep mb-10">
+              À lire ensuite
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-14">
               {related.map((a) => (
                 <ArticleCard key={a.slug} article={a} />
               ))}
