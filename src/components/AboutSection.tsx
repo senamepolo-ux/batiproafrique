@@ -21,14 +21,17 @@ export default function AboutSection() {
             </p>
           </div>
 
-          <div className="rounded-lg overflow-hidden">
+          <figure>
             <img
-              src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80"
-              alt="Plans d'architecte pour un projet de construction en Afrique"
-              className="w-full h-[320px] lg:h-[420px] object-cover"
+              src="/images/articles/maison-laterite.jpg"
+              alt="Maison aux murs de latérite rouge entourée de végétation"
+              className="w-full h-[320px] lg:h-[420px] object-cover rounded-lg"
               loading="lazy"
             />
-          </div>
+            <figcaption className="mt-3 text-sm text-cement-gray">
+              © Leo Espinosa · Jorge Bolio Arquitectura
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

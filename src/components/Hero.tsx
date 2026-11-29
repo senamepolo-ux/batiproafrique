@@ -2,7 +2,7 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-mocha-deep">
       <img
-        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+        src="/images/articles/kere-logement-medecins-leo.jfif"
         alt=""
         className="absolute inset-0 w-full h-full object-cover opacity-40"
       />
@@ -24,6 +24,10 @@ export default function Hero() {
           Découvrir nos guides
         </a>
       </div>
+
+      <p className="absolute bottom-3 right-5 text-xs text-mocha-light">
+        Logement des médecins de Léo, Burkina Faso · © Kéré Architecture
+      </p>
     </section>
   );
 }

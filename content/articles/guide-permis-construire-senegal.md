@@ -6,7 +6,8 @@ date: "2026-04-06"
 priority: 9
 category: "Réglementation"
 excerpt: "Dossier, procédure TéléDAC, délais et coût du permis de construire au Sénégal en 2026, avec les erreurs qui font rejeter une demande."
-image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+image: "/images/articles/plans-architecte.jpg"
+imageCredit: "© Denilson Machado, Studio Guilherme Torres"
 readTime: "6 min"
 tags: ["permis de construire", "réglementation", "sénégal", "TéléDAC", "urbanisme", "loi"]
 ---

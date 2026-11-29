@@ -7,7 +7,8 @@ dateReleve: "2026-08-03"
 priority: 7
 category: "Coûts & Budget"
 excerpt: "Prix du sac de ciment, de la tonne de fer, du m³ de sable et du m² construit au Sénégal en 2026. Chiffres relevés, datés et sourcés."
-image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80"
+image: "/images/articles/briques-motifs.jpg"
+imageCredit: "© Nguyen Tien Thanh, H&P Architects"
 readTime: "13 min"
 tags: ["construction", "sénégal", "budget", "prix", "2026", "maison"]
 ---
